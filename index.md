@@ -21,7 +21,7 @@ title: Home
 
   <article class="post-card">
     <h2>Big Sioux Ice Bowl: Saturday, February 6</h2>
-    <p class="post-meta">John Wheeler and Andrew Klaudt are hosting the Big Sioux Ice Bowl at Big Sioux Rec on February 6. Sign-up will open on UDisc soon, and we're getting ready to order discs. All money raised and non-perishable food collected will be donated to the Brandon Food Pantry. More details are coming soon.</p>
+    <p class="post-meta">John Wheeler and Danny Daggett are hosting the Big Sioux Ice Bowl at Big Sioux Rec on February 6. Sign-up will open on UDisc soon, and we're getting ready to order discs. All money raised and non-perishable food collected will be donated to the Brandon Food Pantry. More details are coming soon.</p>
     <p>
       <a class="btn" href="{{ site.contact.facebook }}" target="_blank" rel="noopener">Get Updates on Facebook</a>
     </p>
