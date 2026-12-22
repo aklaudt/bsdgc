@@ -21,9 +21,17 @@ title: Home
 
   <article class="post-card">
     <h2>Big Sioux Ice Bowl: Saturday, February 6</h2>
-    <p class="post-meta">John Wheeler and Danny Daggett are hosting the Big Sioux Ice Bowl at Big Sioux Rec on February 6. Sign-up will open on UDisc soon, and we're getting ready to order discs. All money raised and non-perishable food collected will be donated to the Brandon Food Pantry. More details are coming soon.</p>
+    <p class="post-meta">Registration is open for the 2027 Big Sioux Ice Bowl at Big Sioux Recreation Area in Brandon, hosted by John Wheeler and Danny Daggett. It's one round of singles to raise money for the Brandon Food Pantry, with chili and a potluck afterward.</p>
+    <ul>
+      <li><strong>Schedule:</strong> Sign-in and late registration 9:00 to 9:45 am, tee-off at 10:00 am</li>
+      <li><strong>Entry:</strong> $40 for all divisions (Open, Experienced Amateur, and Beginner Amateur), limited to 72 players</li>
+      <li><strong>Discs:</strong> The first 50 people to register get a premium Ice Bowl stamped disc</li>
+      <li><strong>Extras:</strong> Unlimited mulligans for sale to benefit the pantry, plus a raffle and closest-to-pin prizes</li>
+      <li><strong>Give:</strong> Bring non-perishable food to donate, and a dish to share if you can</li>
+    </ul>
+    <p>Online registration closes Friday, February 5 at 10:00 pm.</p>
     <p>
-      <a class="btn" href="{{ site.contact.facebook }}" target="_blank" rel="noopener">Get Updates on Facebook</a>
+      <a class="btn" href="https://www.discgolfscene.com/tournament/2027_Big_Sioux_Ice_Bowl_2027" target="_blank" rel="noopener">Details & Registration</a>
     </p>
   </article>
 
